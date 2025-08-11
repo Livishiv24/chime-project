@@ -1,0 +1,40 @@
+html {
+  scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+header {
+  background: #333;
+  padding: 10px;
+  position: fixed; /* Stays at the top */
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Each section */
+section {
+  height: 100vh; /* Full screen height */
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+#home { background: lightblue; }
+#about { background: lightgreen; }
+#services { background: lightcoral; }
+#contact { background: lightgoldenrodyellow; }

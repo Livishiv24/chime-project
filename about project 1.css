@@ -1,0 +1,35 @@
+html {
+  scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+header {
+  background: #333;
+  padding: 10px;
+  position: fixed; /* Stays at the top */
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+p
+{
+	border-style:dashed dashed dashed dashed;
+	border-width:3px 3px 3px 3px;
+	border-color:yellow yellow yellow yellow;
+}
